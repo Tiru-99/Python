@@ -1,0 +1,1 @@
+print("tiru is learning python ab hoga tehalka")
